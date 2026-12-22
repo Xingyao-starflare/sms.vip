@@ -63,7 +63,7 @@ const Header = ({ language, onLanguageChange }: HeaderProps) => {
           <div className="flex items-center gap-2 md:gap-4 ml-auto">
             {/* Login Button - Moved to front for mobile visibility */}
             <a
-              href="https://shanxin.sms.vip"
+              href="https://shanxin.sms.vip/app#/login"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1 md:gap-2 bg-cyan-500 hover:bg-cyan-600 text-white px-2 md:px-4 py-2 rounded-lg transition-colors font-semibold h-9 md:h-10 whitespace-nowrap text-sm md:text-base"
@@ -124,7 +124,7 @@ const Header = ({ language, onLanguageChange }: HeaderProps) => {
               </Link>
             ))}
             <a
-              href="https://shanxin.sms.vip"
+              href="https://shanxin.sms.vip/app#/login"
               target="_blank"
               rel="noopener noreferrer"
               className="block px-4 py-3 text-cyan-400 font-semibold hover:bg-slate-800 transition-colors"
